@@ -278,5 +278,69 @@
 		"gp": "Las Vegas GP",
 		"year": 2026,
 		"check": { "driverId": "piastri", "constructorId": "mclaren", "circuitId": "vegas" }
+	},
+	{
+		"text": "Uh, what does that mean? I have to speak to the engine myself?\n— So they should be getting better.\nI think I should be like 'Oh, clutch, I'm switching! You'll be punished otherwise!'",
+		"speaker": "Max Verstappen and Tom Hart",
+		"team": "Red Bull",
+		"gp": "São Paulo GP",
+		"year": 2026,
+		"check": { "driverId": "max_verstappen", "constructorId": "red_bull", "circuitId": "interlagos" }
+	},
+	{
+		"text": "Someone left their iPhone in my cockpit. What should I do? Throw it away or come in?",
+		"speaker": "Robert Kubica",
+		"team": "Renault",
+		"gp": "Bahrain GP",
+		"year": 2010,
+		"check": { "driverId": "kubica", "constructorId": "renault", "circuitId": "bahrain" }
+	},
+	{
+		"text": "Why am I hearing the radio of others? I was hearing Hamilton on the radio.",
+		"speaker": "Charles Leclerc",
+		"team": "Ferrari",
+		"gp": "Portuguese GP",
+		"year": 2020,
+		"check": { "driverId": "leclerc", "constructorId": "ferrari", "circuitId": "portimao" }
+	},
+	{
+		"text": "Good weather for… a duck!",
+		"speaker": "Valtteri Bottas",
+		"team": "Alfa Romeo",
+		"gp": "Canadian GP",
+		"year": 2023,
+		"check": { "driverId": "bottas", "constructorId": "alfa", "circuitId": "villeneuve" }
+	},
+	{
+		"text": "— Can you bring it back?\nNo… I'm in the f***ing wall.",
+		"speaker": "Aston Martin and Lance Stroll",
+		"team": "Aston Martin",
+		"gp": "Saudi Arabian GP",
+		"year": 2024,
+		"check": { "driverId": "stroll", "constructorId": "aston_martin", "circuitId": "jeddah" }
+	},
+	{
+		"text": "That ***** idiot. I wanna hit him when I see him.",
+		"speaker": "Kimi Räikkönen",
+		"team": "Lotus",
+		"gp": "Monaco GP",
+		"year": 2013,
+		"check": { "driverId": "raikkonen", "constructorId": "lotus_f1", "circuitId": "monaco" }
+	},
+	{
+		"text": "Magnussen is and will always be stupid. It's a fact.",
+		"speaker": "Charles Leclerc",
+		"team": "Alfa Romeo",
+		"gp": "Japanese GP",
+		"year": 2018,
+		"check": { "driverId": "leclerc", "constructorId": "sauber", "circuitId": "suzuka" }
+	},
+	{
+		"text": "It's too f***ing late now!",
+		"speaker": "Kimi Räikkönen",
+		"team": "Alfa Romeo",
+		"gp": "British GP",
+		"year": 2020,
+		"check": { "driverId": "raikkonen", "constructorId": "alfa", "circuitId": "silverstone" }
 	}
 ]

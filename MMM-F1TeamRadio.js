@@ -24,7 +24,9 @@ Module.register("MMM-F1TeamRadio", {
 			Audi: "#C8CED4",
 			Haas: "#FF5A5F",
 			Cadillac: "#D4AF37",
-			Lotus: "#FFC107"
+			Lotus: "#FFC107",
+			Renault: "#FFF500",
+			"Alfa Romeo": "#E8456B"
 		}
 	},
 
