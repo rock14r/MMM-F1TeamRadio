@@ -336,11 +336,35 @@
 		"check": { "driverId": "leclerc", "constructorId": "sauber", "circuitId": "suzuka" }
 	},
 	{
-		"text": "It's too f***ing late now!",
+		"text": "—Box, Box, Box. STAY OUT! STAY OUT! STAY OUT!\nIt's too f***ing late now!",
 		"speaker": "Kimi Räikkönen",
 		"team": "Alfa Romeo",
 		"gp": "British GP",
 		"year": 2020,
 		"check": { "driverId": "raikkonen", "constructorId": "alfa", "circuitId": "silverstone" }
+	},
+	{
+		"text": "It's Friday theeen, it's Saturday, Sunday, WHAAAT?",
+		"speaker": "Lando Norris",
+		"team": "McLaren",
+		"gp": "Tuscan GP",
+		"year": 2020,
+		"check": { "driverId": "norris", "constructorId": "mclaren", "circuitId": "mugello" }
+	},
+	{
+		"text": "Who let the dogs out!?",
+		"speaker": "Sebastian Vettel",
+		"team": "Ferrari",
+		"gp": "Bahrain GP",
+		"year": 2020,
+		"check": { "driverId": "vettel", "constructorId": "ferrari", "circuitId": "bahrain" }
+	},
+	{
+		"text": "Ah, my shifts feel like Monaco GP 1972!",
+		"speaker": "Max Verstappen",
+		"team": "Red Bull",
+		"gp": "Monaco GP",
+		"year": 2025,
+		"check": { "driverId": "max_verstappen", "constructorId": "red_bull", "circuitId": "monaco" }
 	}
 ]
