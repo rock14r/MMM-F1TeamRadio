@@ -17,7 +17,7 @@ Module.register("MMM-F1TeamRadio", {
 			"Red Bull": "#4A86DB",
 			Mercedes: "#27F4D2",
 			McLaren: "#FF8000",
-			"Aston Martin": "#CEDC00",
+			"Aston Martin": "#3FBF6A",
 			Alpine: "#FF87BC",
 			Williams: "#64C4FF",
 			"Racing Bulls": "#6692FF",
