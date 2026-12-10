@@ -4,6 +4,8 @@ A [MagicMirror²](https://magicmirror.builders/) module that shows a randomly pi
 
 <img width="368" height="316" alt="Screenshot 2026-12-10 111359" src="https://github.com/user-attachments/assets/c52bf4b7-170f-42e3-b6ed-decad0b3c258" />
 
+<img width="409" height="132" alt="Screenshot 2026-11-01 110459" src="https://github.com/user-attachments/assets/58a4b05a-92ea-4936-8a12-b5f1cba193af" />
+
 ## Installation
 
 1. Clone the repository into your MagicMirror modules folder (no `npm install` needed, the module has no dependencies):
