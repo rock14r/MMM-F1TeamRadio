@@ -336,8 +336,8 @@
 		"check": { "driverId": "leclerc", "constructorId": "sauber", "circuitId": "suzuka" }
 	},
 	{
-		"text": "—Box, Box, Box. STAY OUT! STAY OUT! STAY OUT!\nIt's too f***ing late now!",
-		"speaker": "Kimi Räikkönen",
+		"text": "— Box, Box, Box. STAY OUT! STAY OUT! STAY OUT!\nIt's too f***ing late now!",
+		"speaker": "Alfa Romeo engineer and Kimi Räikkönen",
 		"team": "Alfa Romeo",
 		"gp": "British GP",
 		"year": 2020,
